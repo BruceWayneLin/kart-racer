@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <meta name="theme-color" content="#3d8fe8" />
+  <title>Kart Racer</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/kart-DozaS0b_.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/themes-KzF2ZjdP.js">
+  <link rel="stylesheet" crossorigin href="./assets/kart-t9i5v5IU.css">
+  <meta name="description" content="A 3D kart racer that runs in the browser, built with Three.js. Four tracks, three computer opponents, keyboard, gamepad and touch controls." />
+  <style>
+    body[data-touch] .panel { touch-action: pan-y; }
+    body[data-touch] .panel .keys, body[data-touch] .panel .tips { display: none; }
+    @media (max-width: 480px) and (orientation: portrait) {
+      .touch .tl button, .touch .tr button { width: 20vw; height: 20vw; }
+      .touch .tl button:first-child { left: 4vw; } .touch .tl button:last-child { left: 26vw; }
+      .touch .tr button:first-child { right: 26vw; } .touch .tr button:last-child { right: 4vw; }
+    }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+</body>
+</html>
